@@ -1,0 +1,10 @@
+dataset,status,rows,columns,missing_cells,duplicate_rows
+clean_orders.csv,READ SUCCESSFULLY,99441,11,10838,0
+clean_customers.csv,READ SUCCESSFULLY,99441,5,0,0
+clean_sellers.csv,READ SUCCESSFULLY,3095,4,0,0
+clean_products.csv,READ SUCCESSFULLY,32951,9,2448,0
+clean_order_items.csv,READ SUCCESSFULLY,112650,7,0,0
+clean_payments.csv,READ SUCCESSFULLY,103886,5,0,0
+clean_reviews.csv,READ SUCCESSFULLY,99224,7,145932,0
+clean_geolocation.csv,READ SUCCESSFULLY,738332,5,0,0
+clean_category_translation.csv,READ SUCCESSFULLY,71,2,0,0
